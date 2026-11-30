@@ -1,0 +1,21 @@
+{
+  "data": {
+    "title": "Library Data Engineer",
+    "location": "Anápolis, Brazil",
+    "workArrangement": "Fully remote"
+  },
+  "evidence": [
+    {
+      "pointer": "/title",
+      "quote": "Library Data Engineer"
+    },
+    {
+      "pointer": "/location",
+      "quote": "Anápolis, Brazil"
+    },
+    {
+      "pointer": "/workArrangement",
+      "quote": "Fully remote"
+    }
+  ]
+}

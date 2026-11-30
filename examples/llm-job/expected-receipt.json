@@ -1,0 +1,16 @@
+{
+  "coverage": {
+    "grounded": 2,
+    "total": 3,
+    "missing": 0,
+    "ambiguous": 0,
+    "invalid": 1,
+    "ratio": 0.6666666666666666
+  },
+  "issues": [
+    {
+      "pointer": "/workArrangement",
+      "code": "quote-not-found"
+    }
+  ]
+}
